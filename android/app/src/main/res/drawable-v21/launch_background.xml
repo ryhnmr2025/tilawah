@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Latar layar pembuka native, disamakan dengan warna splash Flutter
+     supaya tidak berkedip putih sebelum aplikasi tampil. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/brand_primary" />
+</layer-list>

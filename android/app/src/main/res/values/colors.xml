@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sama dengan AppColors.primary di lib/core/app_colors.dart -->
+    <color name="brand_primary">#0E6B5C</color>
+    <color name="brand_primary_light">#138A74</color>
+</resources>
